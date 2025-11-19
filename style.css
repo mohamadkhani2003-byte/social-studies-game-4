@@ -1,0 +1,48 @@
+
+@font-face {
+  font-family: 'B Nazanin Custom';
+  src: url('assets/fonts/BNazanin.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: 'B Titr Custom';
+  src: url('assets/fonts/BTitr.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+*{box-sizing:border-box}body{margin:0;font-family:"B Titr Custom", Vazirmatn, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:linear-gradient(180deg,#c3fbd8 0%,#e6f7ff 100%);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.container{width:100%;max-width:820px}
+header{text-align:center;margin-bottom:18px}
+h1{font-size:2.2rem;margin:0;color:#114b5f}
+.subtitle{margin:6px 0 18px;color:#2d6a4f}
+.card{background:linear-gradient(180deg,rgba(255,255,255,0.9),#ffffff);padding:22px;border-radius:20px;box-shadow:0 12px 30px rgba(16,24,40,0.12)}
+.progress{font-weight:700;color:#2b2b2b;margin-bottom:10px}
+.question{font-size:1.4rem;padding:14px;border-radius:12px;background:linear-gradient(90deg,#fff7e6,#fff);box-shadow:inset 0 -2px 0 rgba(0,0,0,0.03);min-height:72px;display:flex;align-items:center}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.choice{padding:12px;border-radius:12px;border:2px solid transparent;cursor:pointer;font-weight:700;box-shadow:0 8px 20px rgba(12,12,12,0.06);background:#fff;transition:transform .18s ease,border-color .12s}
+.choice:hover{transform:translateY(-4px)}
+.choice.correct{border-color:#4caf50;background:linear-gradient(90deg,#e8f5e9,#fff)}
+.choice.wrong{border-color:#e53935;background:linear-gradient(90deg,#ffebee,#fff)}
+.controls{display:flex;justify-content:space-between;margin-top:14px}
+.btn{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+.btn.primary{background:#ff6f91;color:#fff;box-shadow:0 8px 20px rgba(255,111,145,0.18)}
+.btn.ghost{background:transparent;border:2px dashed rgba(0,0,0,0.08)}
+.result{text-align:center;padding:28px;border-radius:18px;background:linear-gradient(180deg,#fff,#fffef6);box-shadow:0 12px 30px rgba(16,24,40,0.08)}
+.star{width:120px;margin-bottom:8px}
+footer{text-align:center;margin-top:12px;color:#2d6a4f}
+@media(max-width:520px){.choices{grid-template-columns:1fr}.question{font-size:1.1rem}}
+
+.subtitle { font-family: 'B Nazanin Custom'; }
+.answerBox { 
+    width:100%; 
+    padding:14px; 
+    border-radius:12px; 
+    border:2px solid #ddd;
+    font-size:1.2rem;
+    font-family:'B Nazanin Custom';
+    margin-top:12px;
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>بازی مطالعات اجتماعی — نهم</title>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>مطالعات اجتماعی</h1>
+      <p class="subtitle"></p>
+    </header>
+
+    <main id="game">
+      <div id="card" class="card">
+        <div class="progress">سؤال <span id="current">1</span>/<span id="total">?</span></div>
+        <div id="question" class="question">در حال بارگذاری...</div>
+
+        <input id="answerBox" class="answerBox" placeholder="پاسخ را بنویس..." />
+
+        <div class="controls">
+          
+          <button id="next" class="btn primary" style="display:none">سؤال بعدی</button>
+        </div>
+      </div>
+
+      <div id="result" class="result" style="display:none">
+        <img src="assets/star.svg" alt="star" class="star">
+        <h2 id="scoreText">آفرین!</h2>
+        <p id="details"></p>
+        <button id="restart" class="btn primary">تکرار بازی</button>
+      </div>
+    </main>
+
+    
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
